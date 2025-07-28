@@ -349,7 +349,7 @@ func (self *Account) TransferSignedTxWithGuaranteeRetry(c *client.Client, to *Ac
 		if err == nil {
 			break // Succeed, let's break the loop
 		}
-		log.Printf("Failed to execute: err=%s", err.Error())
+		log.Printf("TransferSignedTxWithGuaranteeRetry:Failed to execute: err=%s", err.Error())
 		time.Sleep(1 * time.Second) // Mostly, the err is `txpool is full`, retry after a while.
 		//numChargedAcc, lastFailedNum = estimateRemainingTime(accGrp, numChargedAcc, lastFailedNum)
 	}
@@ -2093,7 +2093,7 @@ func (a *Account) SmartContractExecutionWithGuaranteeRetry(gCli *client.Client, 
 		if err == nil {
 			break
 		}
-		log.Printf("Failed to execute: err=%s", err.Error())
+		log.Printf("SmartContractExecutionWithGuaranteeRetry:Failed to execute: err=%s", err.Error())
 		time.Sleep(1 * time.Second) // Mostly, the err is `txpool is full`, retry after a while.
 	}
 	ctx, cancelFn := context.WithTimeout(context.Background(), 10*time.Second)
