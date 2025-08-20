@@ -3,7 +3,7 @@ module github.com/kaiachain/kaia-load-tester
 go 1.23.7
 
 require (
-	github.com/kaiachain/kaia v1.0.4-0.20250728082804-ed99eb738307 // v2.0.0 commit hash
+	github.com/kaiachain/kaia v1.0.4-0.20250811023643-324632116901 // v2.1.0 commit hash
 	github.com/myzhan/boomer v1.6.0
 	github.com/tidwall/gjson v1.12.1
 	github.com/urfave/cli v1.20.0
